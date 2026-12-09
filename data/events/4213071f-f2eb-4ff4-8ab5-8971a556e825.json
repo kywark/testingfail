@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "0d3cedfb-b61e-4207-9318-1a179d88965a": {
+      "label": "video",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://dn790001.ca.archive.org/0/items/DuckandC1951/DuckandC1951.mp4",
+      "duration": 554,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "description"
+        }
+      ]
+    }
+  ],
+  "citation": "citation",
+  "label": "video",
+  "av_file_order": [
+    "0d3cedfb-b61e-4207-9318-1a179d88965a"
+  ],
+  "created_at": "2026-12-09T18:44:24.266Z",
+  "created_by": "kywark",
+  "updated_at": "2026-12-09T18:44:24.266Z",
+  "updated_by": "kywark"
+}
