@@ -11,10 +11,14 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 jobs:
   checkout-build-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     concurrency:
       group: deploy-to-main-group
       cancel-in-progress: true
@@ -76,9 +80,6 @@ jobs:
         if: ${{ env.project_publish_publish_pages_app == 'true' }}
         id: deployment
         uses: actions/deploy-pages@v4
-        env:
-          name: github-pages
-          url: ${{ steps.deployment.outputs.page_url }}
 
       - name: Create an offline site
         if: ${{ env.project_publish_publish_static_site == 'true' }}
