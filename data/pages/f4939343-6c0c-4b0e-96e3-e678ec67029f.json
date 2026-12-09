@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-09T18:45:25.927Z",
+  "created_by": "kywark",
+  "title": "audio",
+  "slug": "audio",
+  "updated_at": "2026-12-09T18:45:25.927Z",
+  "updated_by": "kywark",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "afca14f8-74ad-4260-98fe-9a009c81ccf5"
+  }
+}
